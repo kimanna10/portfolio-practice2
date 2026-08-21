@@ -1,0 +1,51 @@
+@media (min-width: 1440px) {
+  .container {
+    padding: 0 32px;
+  }
+  .section {
+    padding: 60px 0;
+  }
+  .navigation {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 24px 0px;
+    align-items: center;
+  }
+  .nav-links {
+    flex-direction: row;
+    width: auto;
+    gap: 32px;
+  }
+  .btn {
+    font-size: 1.25rem;
+    line-height: 24px;
+  }
+  .btn-1 {
+    padding: 16px 20px;
+  }
+  .hero-wrap {
+    flex-direction: row-reverse;
+    gap: 0;
+    align-items: end;
+  }
+  .hero-wrap img,
+  .hero-content {
+    width: 50%;
+  }
+  .social {
+    padding-bottom: 6px;
+  }
+  .hero-title {
+    gap: 20px;
+  }
+  .hero-title p {
+    font-size: 3rem;
+    line-height: 56px;
+  }
+  .outline {
+    -webkit-text-stroke-width: 6px;
+  }
+  .btn-social {
+    padding: 18px;
+  }
+}
